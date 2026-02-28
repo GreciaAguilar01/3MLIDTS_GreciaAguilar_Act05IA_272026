@@ -1,0 +1,14 @@
+Nombre: Grecia
+Apellidos: Aguilar Velazquez
+Edad: 19
+Telefono: 9613552496
+Estatura: 1.65
+Genero: Femenino
+
+Nombre: Max
+Apellidos: Ruiz Dominguez
+Edad: 14
+Telefono: 9624673495
+Estatura: 1.50
+Genero: Masculino
+
